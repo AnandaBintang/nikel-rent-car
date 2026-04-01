@@ -35,8 +35,8 @@ Aplikasi web untuk monitoring dan pemesanan kendaraan pada perusahaan tambang ni
 
 ```bash
 # 1. Clone repository
-git clone <repo-url>
-cd technical-test
+git clone https://github.com/AnandaBintang/nikel-rent-car.git
+cd nikel-rent-car
 
 # 2. Install PHP dependencies
 composer install
@@ -50,17 +50,12 @@ php artisan key:generate
 #    DB_USERNAME=root
 #    DB_PASSWORD=
 
-# 5. Buat database
-mysql -u root -e "CREATE DATABASE IF NOT EXISTS technical_test;"
-
-# 6. Jalankan migration & seeder
+# 5. Jalankan migration & seeder
 php artisan migrate:fresh --seed
 
-# 7. Jalankan server
+# 6. Jalankan server
 php artisan serve
 ```
-
-Akses aplikasi di: **http://localhost:8000**
 
 ## Panduan Penggunaan
 
